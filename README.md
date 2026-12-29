@@ -11,6 +11,7 @@ I take products from idea to real customers by directing AI agents. I'm not a tr
 
 - **Each model has its own job.** One plans and checks, another builds, and small models make simple edits.
 - **Nobody approves their own work.** A stronger, read-only model reviews the risky changes, such as money, logins and data.
+- **The agents work from written notes.** My projects, decisions and open work live in a private knowledge base that they search as they work. Here's [how to build one](https://github.com/greennell96/ai-agent-workflow/tree/main/knowledge-base), with templates and a search script.
 - **I measure what the agents spend.** Across 66 builds, 37% of the building agent's tokens went on checking whether commands had finished. A single check script replaced that.
 - **I keep the final say.** Merging and changing production data need my approval, and I test in the live app.
 
